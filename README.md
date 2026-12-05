@@ -1,2 +1,3 @@
 # docs-site
-Blast Radius demo repo
+
+Demo repo for Blast Radius. Owned by the team in owners.yaml.
